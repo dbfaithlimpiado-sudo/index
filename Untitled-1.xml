@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Autobiography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Personal Autobiography</h1>
+    <nav>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#hobbies">My Hobbies</a></li>
+            <li><a href="#favorites">My Favorites</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- ABOUT ME -->
+    <article id="about">
+        <h2>About Myself</h2>
+
+        <section class="profile">
+            <figure>
+                <img src="https://scontent.fmnl40-2.fna.fbcdn.net/v/t39.30808-6/611707069_2127117131430254_290411729505174097_n.jpg?stp=c0.185.720.720a_dst-jpg_s206x206_tt6&_nc_cat=108&ccb=1-7&_nc_sid=7a06f5&_nc_eui2=AeEudk2kcmAup2Wj_kvk8ZSRLfA114mPxLQt8DXXiY_EtIIPZZ5DqzQkw3NEcHLMJpz2acKn1ca1n1pNgGnwMtNO&_nc_ohc=3FDeX3tR0RsQ7kNvwFTT6Dg&_nc_oc=AdnCheGKuxo6ZOg1cT49xHyh7ePS2JUfOESJzvjprFNzqzeEL9XwQ-nsBBIxhQ7qaHc&_nc_zt=23&_nc_ht=scontent.fmnl40-2.fna&_nc_gid=PiVcPEfXNVF_qSH6Gic0Zg&oh=00_Afr5Ni-2a4YKH-1LxkMKZmobpbGd-hbzzOkEIOMMgiNTBQ&oe=696BA2C2" alt="My Profile Picture">
+                <figcaption>My Profile</figcaption>
+            </figure>
+
+            <div class="info">
+                <p><strong>Name:</strong> Debbie Faith Limpiado</p>
+                <p><strong>Birthdate:</strong> November 8, 2005</p>
+                <p><strong>Address:</strong> Carmen, Agusan del Norte</p>
+                <p><strong>Occupation:</strong> Bachelor of Science in Information Technology, 2 year Student</p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Childhood</h3>
+            <p>
+                I had a happy and simple childhood surrounded by my family and friends.
+                I enjoyed playing outdoor games and exploring nature.
+            </p>
+        </section>
+
+        <section>
+            <h3>Teenage Life</h3>
+            <p>
+                During my teenage years, I discovered my interests and developed my skills.
+                I became more responsible and focused on my goals.
+            </p>
+        </section>
+
+        <section>
+            <h3>Adulthood</h3>
+            <p>
+                As an adult, I continue to learn, grow, and pursue my dreams while preparing
+                for my future career.
+            </p>
+        </section>
+    </article>
+
+    <!-- HOBBIES -->
+    <article id="hobbies">
+        <h2>My Hobbies</h2>
+
+        <section class="columns">
+            <div>
+                <h3>Indoor Hobbies</h3>
+                <ul>
+                    <li>Reading books</li>
+                    <li>Watching movies</li>
+                    <li>Playing video games</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Outdoor Hobbies</h3>
+                <ul>
+                    <li>Jogging</li>
+                    <li>Volleyball</li>
+                    <li>Traveling</li>
+                </ul>
+            </div>
+        </section>
+    </article>
+
+    <!-- FAVORITES -->
+    <article id="favorites">
+        <h2>My Favorites</h2>
+
+        <section class="columns">
+            <figure>
+                <img src="data:image/jpeg;base64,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" alt="Favorite Artist">
+                <figcaption>Favorite Artist</figcaption>
+                <p>This is Alec Benjamin, My favorite artist that  inspires me through meaningful and heartfelt music.</p>
+            </figure>
+
+            <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaVDBYSWn-99p-XpTlv2D8FSaVkHTrPKPBGQ&s" alt="Favorite Food">
+                <figcaption>Favorite Food</figcaption>
+                <p>I love this food because of its delicious taste.</p>
+            </figure>
+
+            <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgu93lWl03SS9wChz3o6ObWHxr5CVVBZEBVA&s" alt="Favorite Drink">
+                <figcaption>Favorite Drink</figcaption>
+                <p>This drink gives me the refreshment and delightfulness i need.</p>
+            </figure>
+        </section>
+    </article>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Debbie Faith Limpiado. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
